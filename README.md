@@ -19,6 +19,7 @@
 | [プロトコル v0.1](docs/ai-collaboration-protocol-v0.1.md) | 役割、承認、引き継ぎ、PR監視、停止、独立レビュー |
 | [適用例](examples/README.md) | 架空のプロジェクトでの小さな運用例 |
 | [研究・検証記録](research/README.md) | 由来、検証方針、実践記録の形式 |
+| [スレッド交代時の読み直しを減らす](research/thread-handoff.md) | 役割別の参照範囲、6行の引き継ぎ、機能別の索引 |
 
 ## 適用と改善
 
